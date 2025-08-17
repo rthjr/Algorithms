@@ -1,0 +1,37 @@
++ HashTable algorithm
+- Benefits 
+. lookup time complexity of O(1) because it is the key to search for the value.
+. delete and insertion are efficient because when there is a collision it will use the linear probing to move to the next position index
+. different from normal array on it have key and value as pairs and both of them can be any of data types
+
++ LinkedList algorithm
+- Benefits
+. space using is bast on the data that being add it cat be grow and shrink 
+. insertion and delete are efficient because we dont have to shift the element when we add or delete the element.
+
++ Queue
+- Benefits
+. it follow the rule of FIFO(first in first out) easier to manage the data
+
++ queue Priority
+- Benefits
+. sort from big to small by default
+
++ stack
+- Benefits
+. it follow the rule of LIFO(last in first out) easier to manage the data
+. push and pop it perform the contant time of O(1)
+. limited memory usage it only store the element that being push to the stack
+
++ vector 
+- benefit 
+. limited memory usage it only store the element that being push to the vector
+. vector can be copy and assign derectly
+
++ quicksort
+- benefit
+. it have the ability to sort the larg amount of data 
+. using divide-and-conquer function is the performance of devide data into two small problem and it keep doing until the data is sort 
+  successfully
+. low memory usage it only do the swap of the element and does not need any array to store the element
+. this sort algorithm perform with the time complexity of O(log n)
